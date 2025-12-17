@@ -1,0 +1,23 @@
+body {
+    margin: 16px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 200px;
+    height: fit-content;
+}
+
+.card {
+    width: 550px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #dad7cd;
+    color: #2b2839;
+    border-bottom: 8px solid #3a5a40;
+    border-left: 6px dashed #a3b18a;
+    border-radius: 16px;
+}
